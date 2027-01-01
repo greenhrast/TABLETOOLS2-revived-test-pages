@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Test Tables - Multi-table &amp; Edge Cases</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 16px; background: #f4f5f7; }
+    h3 { margin: 16px 0 8px; font-size: 15px; color: #222; }
+    table { border-collapse: collapse; width: 100%; background: #fff; margin-bottom: 18px; }
+    th, td { border: 1px solid #bbb; padding: 6px 8px; text-align: left; }
+    th { background: #e2e6ec; }
+    tr:nth-child(even) { background: #fafbfc; }
+  </style>
+</head>
+<body>
+  <h3>Table A — Financial / Delta (negative numbers &amp; operators)</h3>
+  <table id="delta-table">
+    <thead>
+      <tr>
+        <th>item</th>
+        <th>delta_pct</th>
+        <th>status</th>
+        <th>notes</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>BTC Spot</td><td>12.40</td><td>OK</td><td>Grid active</td></tr>
+      <tr><td>SOL Hedge</td><td>-8.15</td><td>ALERT</td><td>Near band</td></tr>
+      <tr><td>EUR/USD</td><td>0.00</td><td>FLAT</td><td></td></tr>
+      <tr><td>Fee Rebate</td><td>-1.25</td><td>OK</td><td></td></tr>
+      <tr><td>Slippage</td><td>-4.60</td><td>WARN</td><td>Check depth</td></tr>
+      <tr><td>Yield</td><td>6.80</td><td>OK</td><td></td></tr>
+    </tbody>
+  </table>
+
+  <h3>Table B — Second table on same page (right-click target test)</h3>
+  <table id="second-table">
+    <thead>
+      <tr>
+        <th>port</th>
+        <th>vlan</th>
+        <th>rx_dbm</th>
+        <th>remark</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>OLT-1/1</td><td>101</td><td>-18.4</td><td>Nominal</td></tr>
+      <tr><td>OLT-1/2</td><td>102</td><td>-24.1</td><td></td></tr>
+      <tr><td>OLT-1/3</td><td>103</td><td>-19.0</td><td>OK</td></tr>
+      <tr><td>OLT-1/4</td><td>104</td><td>-27.5</td><td>High loss</td></tr>
+      <tr><td>OLT-1/5</td><td>105</td><td>-20.2</td><td></td></tr>
+      <tr><td>OLT-1/6</td><td>106</td><td>-17.8</td><td>OK</td></tr>
+    </tbody>
+  </table>
+</body>
+</html>

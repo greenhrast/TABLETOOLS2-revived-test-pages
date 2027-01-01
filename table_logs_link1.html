@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Test Table - Nodes &amp; Logs</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 16px; background: #f4f5f7; }
+    table { border-collapse: collapse; width: 100%; background: #fff; }
+    th, td { border: 1px solid #bbb; padding: 6px 8px; text-align: left; }
+    th { background: #e2e6ec; }
+    tr:nth-child(even) { background: #fafbfc; }
+  </style>
+</head>
+<body>
+  <table id="nodes-table">
+    <thead>
+      <tr>
+        <th>date</th>
+        <th>ip</th>
+        <th>description</th>
+        <th>latency_ms</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>01.01.2027</td><td>10.12.0.1</td><td>Core gateway check</td><td>12</td></tr>
+      <tr><td>02.01.2027</td><td>10.12.0.2</td><td>GPON OLT uplink</td><td>18</td></tr>
+      <tr><td>03.01.2027</td><td>10.12.0.10</td><td>DHCP lease sync</td><td>45</td></tr>
+      <tr><td>04.01.2027</td><td>10.12.0.11</td><td>DNS resolver ping</td><td></td></tr>
+      <tr><td>05.01.2027</td><td>192.168.1.1</td><td>Branch router WAN</td><td>104</td></tr>
+      <tr><td>06.01.2027</td><td>192.168.1.5</td><td>RADIUS auth timeout</td><td>230</td></tr>
+      <tr><td>07.01.2027</td><td>192.168.1.20</td><td></td><td>8</td></tr>
+      <tr><td>08.01.2027</td><td>172.16.4.9</td><td>SNMP poll OK</td><td>31</td></tr>
+      <tr><td>09.01.2027</td><td>172.16.4.14</td><td>BGP session flap</td><td>512</td></tr>
+      <tr><td>10.01.2027</td><td>172.16.4.25</td><td>NTP drift warning</td><td>64</td></tr>
+      <tr><td>11.01.2027</td><td>10.20.8.3</td><td>Edge switch port 24</td><td>19</td></tr>
+      <tr><td>12.01.2027</td><td>10.20.8.100</td><td>Packet loss spike</td><td>890</td></tr>
+      <tr><td>13.01.2027</td><td>192.168.50.2</td><td>VoIP SIP register</td><td>27</td></tr>
+      <tr><td>14.01.2027</td><td>192.168.50.77</td><td>Maintenance window</td><td></td></tr>
+      <tr><td>15.01.2027</td><td>10.99.0.5</td><td>Optical RX check</td><td>15</td></tr>
+    </tbody>
+  </table>
+</body>
+</html>

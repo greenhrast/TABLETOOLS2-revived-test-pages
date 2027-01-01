@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Test Layout - Index</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      overflow: hidden;
+      background: #dfe3e8;
+    }
+    .layout {
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+      width: 100vw;
+    }
+    .banner-frame {
+      width: 100%;
+      height: 110px;
+      border: 0;
+      border-bottom: 1px solid #c4cbd3;
+      flex-shrink: 0;
+    }
+    .body-row {
+      display: flex;
+      flex: 1;
+      min-height: 0;
+    }
+    .content-frame {
+      width: 240px;
+      height: 100%;
+      border: 0;
+      border-right: 1px solid #c4cbd3;
+      flex-shrink: 0;
+    }
+    .main-frame {
+      flex: 1;
+      height: 100%;
+      border: 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="layout">
+    <iframe class="banner-frame" src="banner.htm" name="bannerFrame" title="Banner"></iframe>
+    <div class="body-row">
+      <iframe class="content-frame" src="content.htm" name="contentFrame" title="Content"></iframe>
+      <iframe class="main-frame" src="table_100_rows.html" name="mainFrame" title="Main"></iframe>
+    </div>
+  </div>
+</body>
+</html>
